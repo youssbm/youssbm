@@ -34,6 +34,7 @@ I run [SFAX.io](https://sfax.io), a small applied AI practice. Most of my work i
 
 ### Code
 
+- **[OpenCashFlow](https://github.com/youssbm/opencashflow)** Open-source cash-flow underwriting for SME credit risk. It turns open-banking transactions into 151 features, probability-of-default scores and explanations, with LimiX-2 as the primary tabular foundation model. Python.
 - **[agent-dream](https://github.com/youssbm/agent-dream)** An MCP server that verifies and organizes durable memory for coding agents using their past sessions. TypeScript.
 - **[opencode-goal-plugin](https://github.com/youssbm/opencode-goal-plugin)** Long-running goal mode for AI coding agents: `/goal` commands, persistent objectives, completion evidence, a TUI indicator. TypeScript.
 - **[Zero-Knowledge-Proofs-MVP-API](https://github.com/youssbm/Zero-Knowledge-Proofs-MVP-API)** An SDK that makes zero-knowledge assertions usable by developers who are not cryptographers. Python.
