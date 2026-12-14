@@ -55,12 +55,16 @@ The models predict crashes, not insurance losses. The repository has the data, t
 
 ### Code
 
+- **[Hammerlane](https://github.com/youssbm/hammerlane)** An open benchmark for the crash risk of trucking carriers. It compares the LimiX-2 tabular foundation model with classic machine learning on public US federal data. Python.
 - **[OpenCashFlow](https://github.com/youssbm/opencashflow)** An open-source tool for small business credit risk. It changes open-banking transactions into 151 features. Then it gives the probability of default and the reasons. LimiX-2 is the primary tabular foundation model. Python.
 - **[agent-dream](https://github.com/youssbm/agent-dream)** An MCP server for the memory of coding agents. It reads past sessions. Then it examines and organizes the memory. TypeScript.
 - **[opencode-goal-plugin](https://github.com/youssbm/opencode-goal-plugin)** A plugin that gives AI coding agents a long-term goal mode. It has `/goal` commands, saved objectives, proof of completion and a terminal status display. TypeScript.
+
+<!-- Hidden projects
 - **[Zero-Knowledge-Proofs-MVP-API](https://github.com/youssbm/Zero-Knowledge-Proofs-MVP-API)** A software kit for zero-knowledge proofs. Developers who are not cryptographers can use it. Python.
 - **[Multi-Object-Tracking](https://github.com/youssbm/Multi-Object-Tracking)** A face tracker. It finds the target again after an object hides it. Python.
 - **[Multi-scale finite elements for homogenization](https://github.com/youssbm/A-SHORT-AND-VARSATILE-FINITE-ELEMENT-MULTI-SCALE-CODE-FOR-HOMOGENIZATION-PROBLEMS)** My M.S. work at ENSTA Paris. MATLAB.
+-->
 
 ### Publications
 
