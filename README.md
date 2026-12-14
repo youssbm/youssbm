@@ -8,6 +8,27 @@ I run [SFAX.io](https://sfax.io), a small applied AI practice. Most of my work i
 
 ---
 
+## Latest build: Hammerlane
+
+[![Hammerlane: pixel-art trucks on a night road pass under a scanner that rates each one's crash risk](https://raw.githubusercontent.com/youssbm/hammerlane/main/docs/assets/banner.gif)](https://github.com/youssbm/hammerlane)
+
+**Which trucking carriers will crash next year?** Commercial trucking is hard to insure, and much of the carrier risk data sits inside closed, paid software. [Hammerlane](https://github.com/youssbm/hammerlane) is my open benchmark on that question: the LimiX-2 tabular foundation model against XGBoost, LightGBM and logistic regression, on public US federal data for 34,212 carriers.
+
+The catch is that bigger fleets crash more, so fleet size alone already scores 0.763 AUC (0.5 is a coin flip). A model has to show it knows something beyond that.
+
+| Model | Training carriers | AUC, same year | AUC, one year later |
+|---|---|---:|---:|
+| **LimiX-2** | 5,000 | **0.806** | **0.802** |
+| XGBoost | 5,000 | 0.798 | 0.796 |
+| XGBoost | all (29k to 34k) | 0.807 | 0.803 |
+| Fleet size only | all (29k to 34k) | 0.763 | 0.767 |
+
+On the same 5,000 rows, the foundation model edges out every classic model I tried. Give boosted trees about six times the data and they draw level. And LimiX-2 took about 18 minutes on a CPU for a job XGBoost does in a second.
+
+It predicts crashes, not insurance losses. The data, the code and the full results are in the repo, so you can check all of it: **[run it yourself](https://github.com/youssbm/hammerlane#quick-start)**, or [tell me which model to test next](https://github.com/youssbm/hammerlane/issues).
+
+---
+
 ### What I do
 
 **Agents.** Multi-agent systems on MCP and A2A. The hard part is rarely the model. It is tool permissions, memory scope, and knowing when a human should approve the next step.
