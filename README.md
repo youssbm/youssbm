@@ -4,7 +4,7 @@
 
 I operate [SFAX.io](https://sfax.io), a small applied AI practice. Most of my work starts with one question: "Can AI help here?" It ends with a system that a team uses each day.
 
-[sfax.io](https://sfax.io) · [LinkedIn](https://www.linkedin.com/in/youssbm) · [Articles](https://youssbm.medium.com)
+[sfax.io](https://sfax.io) · [LinkedIn](https://www.linkedin.com/in/youssbm) · [Substack](https://youssefbm.substack.com) · [Medium](https://youssbm.medium.com)
 
 ---
 
@@ -28,6 +28,10 @@ With the same 5,000 rows, LimiX-2 has a higher score than each classic model. Wi
 The models predict crashes, not insurance losses. The repository has the data, the code and all results. Thus you can examine each number. **[Run it on your computer](https://github.com/youssbm/hammerlane#quick-start)**, or [tell me which model to test next](https://github.com/youssbm/hammerlane/issues).
 
 ---
+
+### Writing
+
+I write about enterprise AI agents, AI costs and evaluation on [Substack](https://youssefbm.substack.com). New here? Read the [Start Here guide](https://youssefbm.substack.com/p/start-here). My newest post is [OpenCode Crew: Claude Plans, DeepSeek Does the Work](https://youssefbm.substack.com/p/opencode-crew-claude-plans-deepseek).
 
 ### My work
 
