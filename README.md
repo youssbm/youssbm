@@ -62,6 +62,7 @@ I write about enterprise AI agents, AI costs and evaluation on [Substack](https:
 - **[Hammerlane](https://github.com/youssbm/hammerlane)** An open benchmark for the crash risk of trucking carriers. It compares the LimiX-2 tabular foundation model with classic machine learning on public US federal data. Python.
 - **[OpenCashFlow](https://github.com/youssbm/opencashflow)** An open-source tool for small business credit risk. It changes open-banking transactions into 151 features. Then it gives the probability of default and the reasons. LimiX-2 is the primary tabular foundation model. Python.
 - **[agent-dream](https://github.com/youssbm/agent-dream)** An MCP server for the memory of coding agents. It reads past sessions. Then it examines and organizes the memory. TypeScript.
+- **[opencode-crew](https://github.com/youssbm/opencode-crew)** An MCP server that lets Claude plan and review work while OpenCode sub-agents do it. Any OpenCode model can run the tasks, such as DeepSeek V4.1 Flash. It has durable background tasks and a heartbeat watcher. MIT licence. TypeScript.
 - **[opencode-goal-plugin](https://github.com/youssbm/opencode-goal-plugin)** A plugin that gives AI coding agents a long-term goal mode. It has `/goal` commands, saved objectives, proof of completion and a terminal status display. TypeScript.
 
 <!-- Hidden projects
